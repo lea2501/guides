@@ -80,6 +80,44 @@ El launcher los asigna a DF0, DF1, DF2 y DF3. Algunos juegos esperan solamente
 DF0 o no admiten unidades externas; en esos casos iniciar con el primer disco y
 cambiarlo desde la interfaz cuando el juego lo solicite.
 
+## Joystick emulado con el teclado
+
+El preset de máquina puede reservar el puerto 0 para el mouse y el puerto 1 para
+un joystick físico. Si no hay un gamepad conectado, algunos juegos arrancan pero
+no responden a las flechas ni a las teclas de disparo. En ese caso se puede usar
+el teclado como joystick con `-J MB`:
+
+```text
+M   puerto 0: mouse
+B   puerto 1: Keyboard Layout B
+```
+
+El perfil B usa estos controles:
+
+```text
+Flechas                         movimiento
+Ctrl derecho o Alt derecho     disparo / selección
+Shift derecho                  segundo botón
+```
+
+Por ejemplo, esta configuración fue necesaria para jugar *Elvira: The Arcade
+Game* con teclado:
+
+```shell
+$ ~/src/amiberry/install/bin/amiberry \
+  --model A500 \
+  -r "$HOME/games/emu/amiga/bios/kick13-a500.rom" \
+  -J MB \
+  -0 "$HOME/games/emu/amiga/platform/Elvira - The Arcade Game/Elvira - The Arcade Game (1991)(Flair)[cr IP][t +5 AFL](Disk 1 of 2).adf" \
+  -1 "$HOME/games/emu/amiga/platform/Elvira - The Arcade Game/Elvira - The Arcade Game (1991)(Flair)[cr IP][t +5 AFL](Disk 2 of 2).adf" \
+  -G
+```
+
+`-J` recibe dos caracteres, uno por cada puerto. Amiberry también ofrece los
+perfiles A (teclado numérico), C (WASD) y D (flechas con Ctrl izquierdo), pero B
+es el más parecido al mapeo usado en Hatari. Durante una sesión se puede abrir
+la interfaz con `F12` y revisar los dispositivos en `Input`.
+
 Para juegos AGA:
 
 ```shell

@@ -14,8 +14,8 @@ $ gzdoom -config ~/.config/gzdoom/gzdoom_chex_mouseonly.ini -width 1920 -height 
 
 # Chex doom samsara mod
 ```shell
-$ gzdoom -width 1920 -height 1080 -fullscreen -config ~/.config/gzdoom/gzdoom_chex.ini -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/mods/zdoom/samsara/samsara-v0.3666-beta.pk3 ~/games/doom/mods/zdoom/samsara/SchMonsterMixer.pk3 ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad ~/games/doom/mods/zdoom/enhancements/vanilla_essence/vanilla_essence_4_3.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 1 1
-$ gzdoom -width 1920 -height 1080 -fullscreen -config ~/.config/gzdoom/gzdoom_chex_mouseonly.ini -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/mods/zdoom/samsara/samsara-v0.3666-beta.pk3 ~/games/doom/mods/zdoom/samsara/SchMonsterMixer.pk3 ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad ~/games/doom/mods/zdoom/enhancements/vanilla_essence/vanilla_essence_4_3.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 1 1
+$ gzdoom -width 1920 -height 1080 -fullscreen -config ~/.config/gzdoom/gzdoom_chex.ini -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/mods/zdoom/randomizer/samsara/reincarnation/SamsaraReincarnation_v2.2.pk3 ~/games/doom/mods/zdoom/randomizer/samsara/remixer/SamsaraReMixer_v1.2.2.pk3 ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad ~/games/doom/mods/zdoom/enhancements/vanilla_essence/vanilla_essence_4_3.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 1 1
+$ gzdoom -width 1920 -height 1080 -fullscreen -config ~/.config/gzdoom/gzdoom_chex_mouseonly.ini -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/mods/zdoom/randomizer/samsara/reincarnation/SamsaraReincarnation_v2.2.pk3 ~/games/doom/mods/zdoom/randomizer/samsara/remixer/SamsaraReMixer_v1.2.2.pk3 ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad ~/games/doom/mods/zdoom/enhancements/vanilla_essence/vanilla_essence_4_3.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 1 1
 ```
 
 # Mods

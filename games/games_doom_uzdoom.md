@@ -19,6 +19,26 @@ $ ~/src/UZDoom/build/uzdoom -config ~/games/doom/config/zdoom/config_zdoom_hexen
 $ ~/src/UZDoom/build/uzdoom -config ~/games/doom/config/zdoom/config_zdoom_hexen.ini -width 1920 -height 1080 -fullscreen -iwad ~/games/doom/maps/iwads/hexen.wad -file ~/games/doom/maps/hexen/ ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad /home/lea/games/doom/mods/zdoom/enhancements/live_reverb/LiveReverb.pk3 /home/lea/games/doom/mods/zdoom/gameplay/immerse/immerse_v104.pk3 -save ~/games/doom/savegames/hexen/ -skill 3 -warp 1 1 +playerclass Fighter, Cleric, Mage, Random
 ```
 
+# Graphics enhancement
+
+Mejora visual conservadora para Doom vanilla: agrega brightmaps a los sprites, objetos, armas, paredes y pisos sin reemplazar las texturas originales ni modificar la jugabilidad.
+
+```shell
+$ ~/src/UZDoom/build/uzdoom -config ~/games/doom/config/zdoom/config_zdoom.ini -width 1920 -height 1080 -fullscreen -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/maps/doom2/ ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/zdoom/enhancements/brightmaps_plus/bmplus_vanilla.pk3 ~/games/doom/mods/zdoom/enhancements/brightmaps_plus/bmplus_textures.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 01
+```
+
+`bmplus_vanilla.pk3` corresponde a los sprites originales. Si también se carga Doom Sprite Fixing Project, reemplazarlo por `bmplus_spritefix.pk3`; no cargar ambos. Para iluminar únicamente paredes y conservar los pisos originales, reemplazar `bmplus_textures.pk3` por `bmplus_textures_noflats.pk3`.
+
+# Extreme graphics enhancement
+
+Combinación visual para conservar los mapas y el balance de Doom, agregando animaciones y efectos, brightmaps para los sprites, materiales PBR/POM e iluminación atmosférica. Usar la edición `rc2gz` de VLT con UZDoom; `rc2vk` es exclusivamente para VKDoom. VLT ya incluye brightmaps para las texturas, por lo que acá se carga solamente `bmplus_vanilla.pk3` y no `bmplus_textures.pk3`.
+
+```shell
+$ ~/src/UZDoom/build/uzdoom -config ~/games/doom/config/zdoom/config_zdoom.ini -width 1920 -height 1080 -fullscreen -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/maps/doom2/ ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/zdoom/enhancements/beautiful_doom/beautiful_doom_716.pk3 ~/games/doom/mods/zdoom/enhancements/brightmaps_plus/bmplus_vanilla.pk3 ~/games/doom/mods/zdoom/enhancements/vlt-pbr-pom/vlt_pbr_pom-rc2gz.pk3 ~/games/doom/mods/zdoom/enhancements/relighting/relighting_v4.0165b.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 01
+```
+
+Si VLT presenta errores con una versión de UZDoom o con un mapa determinado, quitar solamente `vlt_pbr_pom-rc2gz.pk3`: Beautiful Doom, Brightmaps Plus y Relighting pueden seguir cargándose juntos.
+
 # openbsd
 ```shell
 $ cd /usr/local/share/games/doom/ && ~/src/UZDoom/build/uzdoom -config ~/games/doom/config/zdoom/config_zdoom.ini -width 1920 -height 1080 -fullscreen -iwad ~/games/doom/maps/iwads/doom2.wad -file ~/games/doom/maps/doom2/ ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad ~/games/doom/mods/zdoom/enhancements/vanilla_essence/vanilla_essence_4_3.pk3 -savedir ~/games/doom/savegames/doom2/ -skill 3 -warp 01
