@@ -10,7 +10,7 @@ $ D:\Games\chocolate-doom\chocolate-doom.exe -fullscreen -config D:\Games\doom\c
 
 # Maps
 ```shell
-$ ~/src/chocolate-doom/src/chocolate-doom -fullscreen -config ~/games/doom/config/chocolate/config.ini -iwad ~/games/doom/maps/iwads/doom.wad -merge ~/games/doom/maps/doom/zdoom/sigil/sigil_compat.wad ~/games/doom/maps/doom/zdoom/sigil/sigil_shreds_compat.wad ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad -savedir ~/games/doom/savegames/doom/ -skill 3 -warp 3 1
+$ ~/src/chocolate-doom/src/chocolate-doom -fullscreen -config ~/games/doom/config/chocolate/config.ini -iwad ~/games/doom/maps/iwads/doom.wad -merge ~/games/doom/maps/doom/vanilla/sigil/sigildos.wad ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad -savedir ~/games/doom/savegames/doom/ -skill 3 -warp 3 1
 > D:\Games\chocolate-doom\chocolate-doom.exe -fullscreen -config D:\Games\doom\config\chocolate\config.ini -iwad D:\Games\doom\maps\original\doom.wad -merge D:\Games\doom\maps\doom\zdoom\sigil\sigil_compat.wad D:\Games\doom\maps\doom\zdoom\sigil\sigil_shreds_compat.wad D:\Games\doom\mods\vanilla\sound\pk_doom_sfx\pk_doom_sfx_20120224.wad D:\Games\doom\mods\vanilla\palette\jovian_palette\JoyPal.wad -savedir D:\Games\doom\savegames\doom\ -skill 3 -warp 1 1
 ```
 

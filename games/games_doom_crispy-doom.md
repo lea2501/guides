@@ -9,7 +9,7 @@ $ ~/src/crispy-doom/src/crispy-doom -fullscreen -config ~/games/doom/config/cris
 
 # Maps
 ```shell
-$ ~/src/crispy-doom/src/crispy-doom -fullscreen -config ~/games/doom/config/crispy/config_limit-removing.ini -iwad ~/games/doom/maps/iwads/doom.wad -merge ~/games/doom/maps/doom/zdoom/sigil/sigil_compat.wad ~/games/doom/maps/doom/zdoom/sigil/sigil_shreds_compat.wad -file ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad -savedir ~/games/doom/savegames/doom/ -skill 3 -warp 3 1
+$ ~/src/crispy-doom/src/crispy-doom -fullscreen -config ~/games/doom/config/crispy/config_limit-removing.ini -iwad ~/games/doom/maps/iwads/doom.wad -merge ~/games/doom/maps/doom/limit-removing/sigil/sigil_compat_v1_23.wad ~/games/doom/maps/doom/limit-removing/sigil/sigil_shreds_compat.wad -file ~/games/doom/mods/vanilla/sound/pk_doom_sfx/pk_doom_sfx_20120224.wad ~/games/doom/mods/vanilla/palette/jovian_palette/JovPal.wad -savedir ~/games/doom/savegames/doom/ -skill 3 -warp 3 1
 ```
 
 # Windows
